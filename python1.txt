@@ -1,0 +1,2 @@
+-->operators are same as c
+Control statements are 3 types
