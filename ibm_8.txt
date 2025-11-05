@@ -1,0 +1,10 @@
+pipeline = Pipeline([
+    ("scaler", StandardScaler()),
+    ("poly", PolynomialFeatures(degree=2, include_bias=False)),
+    ("model", LinearRegression())
+])
+
+pipeline.fit(X_train, y_train)
+R2_pipeline = pipeline.score(X_test, y_test)
+print("R² value (Pipeline Polynomial Regression):", R2_pipeline)
+R² value (Pipeline Polynomial Regression): 0.7496153938271239
